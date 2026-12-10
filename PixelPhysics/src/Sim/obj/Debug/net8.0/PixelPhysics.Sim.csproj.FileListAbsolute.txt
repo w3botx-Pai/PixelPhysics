@@ -1,0 +1,11 @@
+C:\Users\Usuario\Documents\Obsidian Vault\Pixel Physics\PixelPhysics\src\Sim\bin\Debug\net8.0\PixelPhysics.Sim.deps.json
+C:\Users\Usuario\Documents\Obsidian Vault\Pixel Physics\PixelPhysics\src\Sim\bin\Debug\net8.0\PixelPhysics.Sim.dll
+C:\Users\Usuario\Documents\Obsidian Vault\Pixel Physics\PixelPhysics\src\Sim\bin\Debug\net8.0\PixelPhysics.Sim.pdb
+C:\Users\Usuario\Documents\Obsidian Vault\Pixel Physics\PixelPhysics\src\Sim\obj\Debug\net8.0\PixelPhysics.Sim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\Obsidian Vault\Pixel Physics\PixelPhysics\src\Sim\obj\Debug\net8.0\PixelPhysics.Sim.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\Obsidian Vault\Pixel Physics\PixelPhysics\src\Sim\obj\Debug\net8.0\PixelPhysics.Sim.AssemblyInfo.cs
+C:\Users\Usuario\Documents\Obsidian Vault\Pixel Physics\PixelPhysics\src\Sim\obj\Debug\net8.0\PixelPhysics.Sim.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\Obsidian Vault\Pixel Physics\PixelPhysics\src\Sim\obj\Debug\net8.0\PixelPhysics.Sim.dll
+C:\Users\Usuario\Documents\Obsidian Vault\Pixel Physics\PixelPhysics\src\Sim\obj\Debug\net8.0\refint\PixelPhysics.Sim.dll
+C:\Users\Usuario\Documents\Obsidian Vault\Pixel Physics\PixelPhysics\src\Sim\obj\Debug\net8.0\PixelPhysics.Sim.pdb
+C:\Users\Usuario\Documents\Obsidian Vault\Pixel Physics\PixelPhysics\src\Sim\obj\Debug\net8.0\ref\PixelPhysics.Sim.dll

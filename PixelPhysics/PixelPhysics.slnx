@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/game/">
+    <Project Path="game/PixelPhysics.csproj">
+      <BuildType Project="Debug" />
+    </Project>
+  </Folder>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Sim/">
+    <Project Path="src/Sim/PixelPhysics.Sim.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/Sim.Tests/">
+    <Project Path="tests/Sim.Tests/PixelPhysics.Sim.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "tKyJLBJxltU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Usuario\\Documents\\Obsidian Vault\\Pixel Physics\\PixelPhysics\\src\\Sim\\PixelPhysics.Sim.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Usuario\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.26\\microsoft.netcore.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\Usuario\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.26\\microsoft.windowsdesktop.app.ref.8.0.26.nupkg.sha512",
+    "C:\\Users\\Usuario\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.26\\microsoft.aspnetcore.app.ref.8.0.26.nupkg.sha512"
+  ],
+  "logs": []
+}

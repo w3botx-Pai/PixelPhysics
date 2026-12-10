@@ -1,0 +1,5 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- TargetFramework se hereda de Directory.Build.props (net8.0) -->
+  </PropertyGroup>
+</Project>
